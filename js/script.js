@@ -133,7 +133,7 @@ const reviewList = [
   {
     type: "사용자후기",
     icon: "fa-comment",
-    img: "assets/images/e8c67e0b-f90f-4b13-9779-011c38a0d19a.progress.JPG",
+    img: "assets/images/e8c67e0b-f90f-4b13-9779-011c38a0d19a.progress.jpg",
     title: "원주한지테마크",
     desc: "한지문화체험관은 다양한 한지 작품과 인형이 전시되어 있어 관람이 즐거웠습니다. 주차는 무료이며 공간도 넉넉해 편리했습니다. 해설 서비스도 제공되어 한지의 역사와 제작 과정을 쉽게 이해할 수 있었습니다. 특히 2층 작가 전시실이 인상적이었고, 한지문화제도 열려 더욱 다채로운 경험을 할 수 있었습니다.",
     link: "#",
@@ -141,7 +141,7 @@ const reviewList = [
   {
     type: "사용자 후기",
     icon: "fa-comment",
-    img: "assets/images/329e3443-7eaf-4ce9-86c4-a1b668f9c70a.progress.JPG",
+    img: "assets/images/329e3443-7eaf-4ce9-86c4-a1b668f9c70a.progress.jpg",
     title: "민물고기생태체험관",
     desc: "민물고기생태체험관은 다양한 민물고기와 해양생물을 저렴한 가격에 볼 수 있는 쾌적한 장소입니다. 여름철에는 시원하게 즐길 수 있으며, 최근 리뉴얼로 더욱 매력적입니다. 주차도 용이해 방문하기 좋은 곳입니다.",
     link: "#",
@@ -149,7 +149,7 @@ const reviewList = [
   {
     type: "여행기사",
     icon: "fa-file-lines",
-    img: "assets/images/83c70ba6-ca6f-4772-9f56-9db427239b8e.progress.JPG",
+    img: "assets/images/83c70ba6-ca6f-4772-9f56-9db427239b8e.progress.jpg",
     title: "[3월 대전 가볼만한 곳] 우암사적공원",
     desc: "대전은 봄철에 벚꽃과 매화가 만개하는 아름다운 여행지입니다. 우암사적공원, 동춘당, 엑스포 과학공원, 국립대전현충원 등 4곳에서 고즈넉한 풍경과 전통 건축물을 감상하며 여유로운 시간을 보낼 수 있습니다. 각 명소는 무료로 개방되어 있어 봄의 정취를 만끽하기에 최적의 장소입니다.",
     link: "#",
@@ -157,7 +157,7 @@ const reviewList = [
   {
     type: "여행기사",
     icon: "fa-file-lines",
-    img: "assets/images/40a29b1a-8009-44a3-bc7b-ba3f2e1cb734.progress.JPG",
+    img: "assets/images/40a29b1a-8009-44a3-bc7b-ba3f2e1cb734.progress.jpg",
     title: "죽변항",
     desc: "죽변항은 울진의 대표적인 명소로, 스카이레일과 등대 등 다양한 볼거리 많아 가족 여행에 적합합니다. 물가도 저렴하고 품질이 좋아 방문객들이 끊이지 않습니다. 비 오는 날에도 활기찬 분위기를 느낄 수 있습니다.",
     link: "#",
@@ -165,7 +165,7 @@ const reviewList = [
   {
     type: "여행기사",
     icon: "fa-file-lines",
-    img: "assets/images/4832ac0d-8752-464b-b7b5-5b27efc91718.progress.JPG",
+    img: "assets/images/4832ac0d-8752-464b-b7b5-5b27efc91718.progress.jpg",
     title:
       "국내 겹벚꽃 명소 3곳 추천 :: 순천 선암사, 용인 은성사, 전주 완산칠봉꽃동산",
     desc: "국내 겹벚꽃 명소로 순천 선암사, 용인 은성사, 전주 완산칠봉꽃동산을 추천합니다. 겹벚꽃은 일반 벚꽃보다 늦게 피어나 봄을 더 길게 즐길 수 있으며, 각 명소마다 독특한 풍경과 매력을 제공합니다. 편안한 신발을 착용하고 대중교통을 이용해 방문해 보세요.",
@@ -397,37 +397,37 @@ document.addEventListener("DOMContentLoaded", () => {
 // nfpe-swiper
 const nfpeList = [
   {
-    img: "assets/images/b884eb5d-0719-4d26-81c2-b7cba425b1d1.progress.JPG",
+    img: "assets/images/b884eb5d-0719-4d26-81c2-b7cba425b1d1.progress.jpg",
     title: "논산딸기축제",
     date: "2026. 3. 26. ~ 2026. 3. 29.",
     link: "#",
   },
   {
-    img: "assets/images/a83410dd-8bf3-423e-9a36-c053f8046d34.progress.JPG",
+    img: "assets/images/a83410dd-8bf3-423e-9a36-c053f8046d34.progress.jpg",
     title: "산수유마을꽃맞이행사",
     date: "2026. 3. 21. ~ 2026. 3. 29.",
     link: "#",
   },
   {
-    img: "assets/images/697d0c72-64ea-49cb-be99-0fe879d482fb.progress.JPG",
+    img: "assets/images/697d0c72-64ea-49cb-be99-0fe879d482fb.progress.jpg",
     title: "2026 문화요일 청춘마이크 <전라·제주권>",
     date: "2026. 3. 12. ~ 2026. 12. 11.",
     link: "#",
   },
   {
-    img: "assets/images/f509f35e-c4b1-4486-9a54-99f54464c053.progress.JPG",
+    img: "assets/images/f509f35e-c4b1-4486-9a54-99f54464c053.progress.jpg",
     title: "쿠키런 아트 콜라보 특별전",
     date: "2026. 1. 23. ~ 2026. 5. 17.",
     link: "#",
   },
   {
-    img: "assets/images/e6c0a012-e81e-4489-a892-81bc4acbd1df.progress.JPG",
+    img: "assets/images/e6c0a012-e81e-4489-a892-81bc4acbd1df.progress.jpg",
     title: "홍성남당항 새조개축제",
     date: "2026. 1. 17. ~ 2026. 4. 30.",
     link: "#",
   },
   {
-    img: "assets/images/6a2b61d8-1966-484d-a943-0e173dcdb49d.progress.JPG",
+    img: "assets/images/6a2b61d8-1966-484d-a943-0e173dcdb49d.progress.jpg",
     title: "왕가의 산책",
     date: "2026. 1. 5. ~ 2026. 12. 31.",
     link: "#",
@@ -439,31 +439,31 @@ const nfpeList = [
     link: "#",
   },
   {
-    img: "assets/images/9b4c8b4e-94b3-4b65-97d2-6468474719c7.progress.JPG",
+    img: "assets/images/9b4c8b4e-94b3-4b65-97d2-6468474719c7.progress.jpg",
     title: "진해군항제",
     date: "2026. 3. 27. ~ 2026. 4. 5.",
     link: "#",
   },
   {
-    img: "assets/images/acb991d6-a378-4cab-8d8b-bcdade7d7d9f.progress.JPG",
+    img: "assets/images/acb991d6-a378-4cab-8d8b-bcdade7d7d9f.progress.jpg",
     title: "고령 대가야축제",
     date: "2026. 3. 27. ~ 2026. 3. 29.",
     link: "#",
   },
   {
-    img: "assets/images/46635e0e-5fd3-4b19-98e9-435c28bb354e.progress.JPG",
+    img: "assets/images/46635e0e-5fd3-4b19-98e9-435c28bb354e.progress.jpg",
     title: "DMZ세계문학페스타",
     date: "2026. 3. 27. ~ 2026. 3. 29.",
     link: "#",
   },
   {
-    img: "assets/images/cbfd33ce-6507-43bd-94f4-d0fd83055c7d.progress.JPG",
+    img: "assets/images/cbfd33ce-6507-43bd-94f4-d0fd83055c7d.progress.jpg",
     title: "사상 가로공원 벚꽃야장 페스티벌",
     date: "2026. 3. 27. ~ 2026. 3. 29.",
     link: "#",
   },
   {
-    img: "assets/images/ee92bedf-38ae-426b-bcbd-6001a373df1a.progress.JPG",
+    img: "assets/images/ee92bedf-38ae-426b-bcbd-6001a373df1a.progress.jpg",
     title: "서천 동백꽃 주꾸미 축제",
     date: "2026. 3. 21. ~ 2026. 4. 5.",
     link: "#",
