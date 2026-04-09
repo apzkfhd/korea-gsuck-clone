@@ -824,12 +824,10 @@ header {
   position: relative;
   padding: 2rem 0;
 }
-.nfpe-sw .swiper-wrapper,
-.event-sw .swiper-wrapper {
+.nfpe-sw .swiper-wrapper {
   position: relative;
 }
-.nfpe-sw .swiper-wrapper .swiper-slide,
-.event-sw .swiper-wrapper .swiper-slide {
+.nfpe-sw .swiper-wrapper .swiper-slide {
   position: relative;
 }
 .nfpe-card {
@@ -879,9 +877,17 @@ header {
 /*  */
 
 /* event-section */
-.event-card {
+
+.event-sw .swiper-wrapper {
+  position: relative;
   width: 100%;
+}
+.event-sw .swiper-wrapper .swiper-slide {
+  padding: 0 2rem;
+}
+.event-card {
   height: 100%;
+  box-shadow: 0px 0px 5px rgba(26, 26, 26, 0.08);
 }
 .event-card .event-img {
   position: relative;
@@ -910,4 +916,60 @@ header {
 }
 .event-card .event-img .winner {
   background-color: #58585f;
+}
+.event-card:hover .info {
+  box-shadow: 0px 0px 12px rgba(26, 26, 26, 0.08);
+}
+
+/*  */
+/*  */
+.promo-banner-section {
+  position: relative;
+}
+.promo-slide-wrap {
+  padding: 7.2rem 2rem 0;
+  margin: 7.2rem auto 0;
+  max-width: 132rem;
+}
+.promo-sw {
+  position: relative;
+  width: 100%;
+}
+.promo-sw .swiper-wrapper {
+  position: relative;
+  width: 100%;
+}
+.promo-sw .swiper-wrapper .swiper-slide {
+  position: relative;
+  width: 100%;
+}
+.promo-banner {
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+.promo-banner .cont {
+  text-align: left;
+  letter-spacing: -0.02em;
+}
+.promo-banner .cont .title {
+  display: block;
+  font-size: 2.4rem;
+  font-weight: 800;
+  line-height: 120%;
+}
+.promo-banner .cont .desc {
+  width: 100%;
+  margin-top: 0.8rem;
+  font-size: 1.8rem;
+  line-height: 130%;
+  font-weight: 600;
+}
+.promo-banner .promo-img {
+  height: 100%;
+}
+.promo-banner .promo-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }

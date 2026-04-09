@@ -166,7 +166,8 @@ const reviewList = [
     type: "여행기사",
     icon: "fa-file-lines",
     img: "assets/images/4832ac0d-8752-464b-b7b5-5b27efc91718.progress.JPG",
-    title: "국내 겹벚꽃 명소 3곳 추천 :: 순천 선암사, 용인 은성사, 전주 완산칠봉꽃동산",
+    title:
+      "국내 겹벚꽃 명소 3곳 추천 :: 순천 선암사, 용인 은성사, 전주 완산칠봉꽃동산",
     desc: "국내 겹벚꽃 명소로 순천 선암사, 용인 은성사, 전주 완산칠봉꽃동산을 추천합니다. 겹벚꽃은 일반 벚꽃보다 늦게 피어나 봄을 더 길게 즐길 수 있으며, 각 명소마다 독특한 풍경과 매력을 제공합니다. 편안한 신발을 착용하고 대중교통을 이용해 방문해 보세요.",
     link: "#",
   },
@@ -553,7 +554,8 @@ const eventList = [
   },
   {
     img: "assets/images/84582510-9776-41a6-9fab-ed305bc97745.progress.png",
-    title: "밤이 아름다운 여행, 나이트 스냅 챌린지 NIGHT샷 야간 액티비티 사진 공모전 당첨자발표",
+    title:
+      "밤이 아름다운 여행, 나이트 스냅 챌린지 NIGHT샷 야간 액티비티 사진 공모전 당첨자발표",
     date: "2025. 11. 10. ~ 2025. 11. 30.",
     status: "당첨자 발표",
     link: "#",
@@ -620,7 +622,6 @@ document.addEventListener("DOMContentLoaded", () => {
   new Swiper(".event-sw", {
     loop: true,
     slidesPerView: 4,
-    spaceBetween: 30,
 
     pagination: {
       el: ".event-sw-pagination",
@@ -642,49 +643,56 @@ const promoList = [
     title: "설렘 가득한 봄맞이 성공 전략",
     desc: "봄꽃 개화 지도 보고 봄나들이 떠나요!",
     img: "assets/images/11cef03b-8f97-4a77-b6db-2a1bb8e56861.progress.png",
-    bg: "#000",
+    bg: "#ffedfe",
+    color: "#000",
     link: "#",
   },
   {
     title: "배지 모으고 선물 받자💝",
     desc: "도전의 즐거움과 여행의 설렘이 가득한",
     img: "assets/images/2bc1af0a-6402-4912-a0cf-2c0e5fba5698.progress.png",
-    bg: "",
+    bg: "#b4f0f6",
+    color: "#3d3d3d",
     link: "#",
   },
   {
     title: "나를 위한 국내 여행지 추천! AI 콕콕",
     desc: "나의 성향에 맞는 숨겨진 국내 여행지들을 만나보세요!",
     img: "assets/images/c9d5a602-0d50-4afb-a676-6bc30dcf4651.progress.png",
-    bg: "",
+    bg: "#8fdaff",
+    color: "#3d3d3d",
     link: "#",
   },
   {
     title: "대한민국 구석구석 Wallpaper",
     desc: "지금 바로 소장해보세요!",
     img: "assets/images/ae1a8f74-025b-47af-be55-328a662cff2c.progress.png",
-    bg: "",
+    bg: "#b3f2b3",
+    color: "#3d3d3d",
     link: "#",
   },
   {
     title: "여행을 PLAY 하다",
     desc: "소리로 듣는 여행, 오디(Odii)",
     img: "assets/images/28f690f7-1647-4720-9138-daf01f6927f2.progress.png",
-    bg: "",
+    bg: "#f1e2ff",
+    color: "#3d3d3d",
     link: "#",
   },
   {
     title: "디지털 관광주민증",
     desc: "지역별 명예 주민증 받고 혜택받자!",
     img: "assets/images/1cf03aea-bd96-4b8e-b946-e210c50de202.progress.png",
-    bg: "",
+    bg: "#1f70ea",
+    color: "#fff",
     link: "#",
   },
   {
     title: "한국관광콘텐츠랩",
-    desc: "콘텐츠 제작 및 서비스 개발을 위한 <br /> 고품질 관광데이터와 API 제공",
+    desc: "콘텐츠 제작 및 서비스 개발을 위한 고품질 관광데이터와 API 제공",
     img: "assets/images/8b0822f2-4b8b-4892-9b29-c42eb973fa04.progress.png",
-    bg: "",
+    bg: "#151f74",
+    color: "#FFF",
     link: "#",
   },
 ];
@@ -696,14 +704,14 @@ document.addEventListener("DOMContentLoaded", () => {
   promoList.forEach((item) => {
     promoTag += `
       <div class="swiper-slide">
-        <a href="${item.link}" class="promo-banner-inner" style="background-color: ${item.bg}">
+        <a href="${item.link}" class="promo-banner" style="background-color: ${item.bg}">
 
           <div class="cont">
-            <strong class="title">${item.title}</strong>
-            <p>${item.desc}</p>
+            <strong class="title" style="color: ${item.color}">${item.title}</strong>
+            <p class="desc" style="color: ${item.color}">${item.desc}</p>
           </div>
 
-          <div class="img">
+          <div class="promo-img">
             <img src="${item.img}" alt="${item.title}" />
           </div>
 
