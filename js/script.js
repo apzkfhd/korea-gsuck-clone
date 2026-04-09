@@ -397,7 +397,7 @@ document.addEventListener("DOMContentLoaded", () => {
 // nfpe-swiper
 const nfpeList = [
   {
-    img: "b884eb5d-0719-4d26-81c2-b7cba425b1d1.progress.JPG",
+    img: "assets/images/b884eb5d-0719-4d26-81c2-b7cba425b1d1.progress.JPG",
     title: "논산딸기축제",
     date: "2026. 3. 26. ~ 2026. 3. 29.",
     link: "#",
