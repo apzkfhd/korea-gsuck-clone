@@ -133,7 +133,7 @@ const reviewList = [
   {
     type: "사용자후기",
     icon: "fa-comment",
-    img: "assets/images/e8c67e0b-f90f-4b13-9779-011c38a0d19a.progress.jpg",
+    img: "assets/images/e8c67e0b-f90f-4b13-9779-011c38a0d19a.progress.JPG",
     title: "원주한지테마크",
     desc: "한지문화체험관은 다양한 한지 작품과 인형이 전시되어 있어 관람이 즐거웠습니다. 주차는 무료이며 공간도 넉넉해 편리했습니다. 해설 서비스도 제공되어 한지의 역사와 제작 과정을 쉽게 이해할 수 있었습니다. 특히 2층 작가 전시실이 인상적이었고, 한지문화제도 열려 더욱 다채로운 경험을 할 수 있었습니다.",
     link: "#",
@@ -397,7 +397,7 @@ document.addEventListener("DOMContentLoaded", () => {
 // nfpe-swiper
 const nfpeList = [
   {
-    img: "assets/images/b884eb5d-0719-4d26-81c2-b7cba425b1d1.progress.jpg",
+    img: "b884eb5d-0719-4d26-81c2-b7cba425b1d1.progress.JPG",
     title: "논산딸기축제",
     date: "2026. 3. 26. ~ 2026. 3. 29.",
     link: "#",
@@ -421,7 +421,7 @@ const nfpeList = [
     link: "#",
   },
   {
-    img: "assets/images/e6c0a012-e81e-4489-a892-81bc4acbd1df.progress.jpg",
+    img: "assets/images/e6c0a012-e81e-4489-a892-81bc4acbd1df.progress.JPG",
     title: "홍성남당항 새조개축제",
     date: "2026. 1. 17. ~ 2026. 4. 30.",
     link: "#",
@@ -439,13 +439,13 @@ const nfpeList = [
     link: "#",
   },
   {
-    img: "assets/images/9b4c8b4e-94b3-4b65-97d2-6468474719c7.progress.jpg",
+    img: "assets/images/9b4c8b4e-94b3-4b65-97d2-6468474719c7.progress.JPG",
     title: "진해군항제",
     date: "2026. 3. 27. ~ 2026. 4. 5.",
     link: "#",
   },
   {
-    img: "assets/images/acb991d6-a378-4cab-8d8b-bcdade7d7d9f.progress.jpg",
+    img: "assets/images/acb991d6-a378-4cab-8d8b-bcdade7d7d9f.progress.JPG",
     title: "고령 대가야축제",
     date: "2026. 3. 27. ~ 2026. 3. 29.",
     link: "#",
