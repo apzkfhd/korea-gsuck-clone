@@ -973,3 +973,19 @@ header {
   height: 100%;
   object-fit: cover;
 }
+
+/*  */
+/*  */
+
+/* travel-news */
+.travel-news {
+  position: relative;
+  width: 100%;
+}
+.travel-news .inner {
+  padding: 7.2rem 2rem;
+}
+.travel-news .top {
+  display: flex;
+  align-items: center;
+}
