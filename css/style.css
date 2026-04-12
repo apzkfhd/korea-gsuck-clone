@@ -39,6 +39,9 @@ button {
 em {
   font-style: normal;
 }
+i {
+  margin: 0;
+}
 
 .container {
   width: 100%;
@@ -794,13 +797,15 @@ header {
 
 /* nfpe-section */
 .nfpe-section,
-.event-section {
+.event-section,
+.travel-news {
   position: relative;
   width: 100%;
   height: 100%;
 }
 .nfpe-section .top,
-.event-section .top {
+.event-section .top,
+.travel-news .top {
   padding: 7.2rem 2rem 0;
   margin: 7.2rem auto 0;
   border-top: 1px solid #e9e9f4;
@@ -808,7 +813,8 @@ header {
   align-items: center;
 }
 .nfpe-section .top a,
-.event-section .top a {
+.event-section .top a,
+.travel-news .top a {
   display: flex;
   align-items: center;
   text-align: center;
@@ -978,14 +984,101 @@ header {
 /*  */
 
 /* travel-news */
-.travel-news {
+.news-list {
+  position: relative;
+  display: flex;
+  gap: 2.4rem;
+}
+.news-list .news {
+  flex: 1;
+  position: relative;
+  margin-top: 3.2rem;
+}
+.news-list .news a {
+  display: block;
+  height: 26rem;
+  background-color: #f8f8f8;
+  transition: all 0.4s ease;
+  padding: 4.8rem 3.2rem;
+  letter-spacing: -0.02em;
+}
+.news-list .news a:hover {
+  border-radius: 16px;
+}
+.news-list .news .tap {
+  position: relative;
+  width: fit-content;
+  margin: 0;
+  padding: 0 0.8rem;
+  border-radius: 3px;
+  background-color: #d0e0f5;
+  color: #000;
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 1.2rem;
+}
+.news-list .news .notice {
+  background-color: #ffc9d9;
+}
+.news-list .news .tit {
+  font-weight: 600;
+  font-size: 2rem;
+  line-height: 3rem;
+  height: 6rem;
+  display: -webkit-box;
+  word-break: keep-all;
+  text-overflow: ellipsis;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+.news-list .news .date {
+  padding-top: 2.4rem;
+  margin-top: 2.4rem;
+  border-top: 1px solid #e0e0ea;
+  font-size: 1.6rem;
+}
+
+.footer {
   position: relative;
   width: 100%;
+  margin-top: 8rem;
+  background-color: #f0f0f0;
+  border-top: 1px solid #e4e4e4;
+  font-size: 1.6rem;
+  color: #29292c;
 }
-.travel-news .inner {
-  padding: 7.2rem 2rem;
+.footer-related {
+  background-color: #fff;
 }
-.travel-news .top {
+.footer-related .inner {
+  display: flex;
+}
+.footer-related .inner .relat-item {
+  width: 100%;
+  flex: 1;
+  border: 1px solid #e4e4e4;
+}
+.footer-related .inner .relat-item a {
+  width: 100%;
+  height: 5.6rem;
+  margin: 0;
+  padding: 0 36px;
   display: flex;
   align-items: center;
+  justify-content: space-between;
+}
+.footer-related .inner .relat-item .tour-info {
+  gap: 2rem;
+}
+.footer-related .inner .relat-item .tour-info > div {
+  display: flex;
+}
+.footer-related .inner .relat-item .tour-info .tour-img {
+  height: auto;
+  width: 48px;
+}
+.footer-related .inner .relat-item .tour-info img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
 }
