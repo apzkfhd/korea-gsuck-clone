@@ -1082,3 +1082,127 @@ header {
   height: 100%;
   object-fit: contain;
 }
+
+/*  */
+.footer-wrap {
+  position: relative;
+  padding: 4rem 0;
+  border-top: 1px solid #e4e4e4;
+}
+.footer-wrap .footer-top {
+  position: relative;
+}
+.footer-wrap .footer-top .footer-img {
+  width: 15rem;
+  margin: 0;
+}
+.footer-wrap .footer-top .footer-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.footer-mid {
+  display: flex;
+  justify-content: space-between;
+  padding: 4rem 0;
+}
+.footer-mid .info {
+  margin: 0;
+  line-height: 1;
+}
+.footer-mid .add {
+  margin: 0;
+}
+.footer-mid .add address {
+  font-style: normal;
+  color: #29292c;
+}
+.footer-mid .add-list {
+  margin-top: 2rem;
+}
+.footer-mid .add-list li {
+  margin-top: 1.6rem;
+}
+.footer-mid .add-list li span {
+  font-weight: 800;
+  padding-right: 0.5rem;
+}
+/*  */
+.footer-mid .link {
+  width: 32rem;
+}
+.footer-mid .link .direction {
+  display: flex;
+  align-items: center;
+  width: fit-content;
+  gap: 0.4rem;
+  font-weight: 800;
+  margin: 0;
+}
+.footer-mid .link .link-list {
+  display: flex;
+  gap: 1.2rem;
+  margin: 4rem 0.8rem 0 0;
+}
+.footer-mid .link .link-list li {
+  margin: 0;
+}
+.footer-mid .link .link-list a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.2rem;
+  border-radius: 50%;
+  border: 1px solid #e4e4e4;
+  background-color: #fff;
+}
+.footer-mid .link .link-list i {
+  font-size: 24px;
+}
+/*  */
+.footer-bot {
+  padding-top: 4rem;
+  border-top: 1px solid #e4e4e4;
+}
+.footer-bot .fnb {
+  display: flex;
+  justify-content: space-between;
+  gap: 2.4rem;
+}
+.footer-bot .fnb-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.2rem 2.4rem;
+}
+.footer-bot .fnb-list li {
+  margin: 0;
+}
+.footer-bot .fnb-list a {
+  display: block;
+  height: 2.4rem;
+  padding-inline: 0.2rem;
+}
+.footer-bot .fnb-list .emphasis {
+  font-weight: 600;
+  color: #2061dd;
+}
+.footer-bot .logo-list {
+  display: flex;
+  flex-shrink: 0;
+  gap: 2rem;
+  width: 32rem;
+}
+.footer-bot .logo-list li {
+  margin: 0;
+}
+.footer-bot .logo-list a {
+  display: block;
+  height: 2.6rem;
+}
+.footer-bot .logo-list a img {
+  height: 100%;
+}
+.footer-bot .copyright {
+  margin-top: 2.4rem;
+  line-height: 1;
+}
